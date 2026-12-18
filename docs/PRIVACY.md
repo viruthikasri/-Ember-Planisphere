@@ -1,0 +1,2 @@
+# Privacy
+This static project does not ask visitors to create accounts or submit personal information. It does not include analytics or tracking code. The star field is generated locally in the browser.
