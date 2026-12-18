@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d1c">
+  <meta name="description" content="Explore a glowing interactive planisphere of stars and constellations.">
+  <title>Ember Planisphere</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Ember Planisphere home"><span class="brand-mark">✦</span> EMBER <b>PLANISPHERE</b></a>
+      <div class="top-actions"><span class="live-dot"></span><span>CELESTIAL ATLAS</span></div>
+    </header>
+    <section class="hero">
+      <p class="eyebrow">A LITTLE WINDOW INTO THE UNIVERSE</p>
+      <h1>Find your place<br>among the <em>stars.</em></h1>
+      <p class="intro">Explore a living map of the night sky. Select a star, discover a constellation, and let curiosity lead the way.</p>
+      <div class="hero-actions"><button id="exploreBtn" class="primary-btn">Explore the sky <span>↗</span></button><button id="resetBtn" class="quiet-btn">Reset view</button></div>
+    </section>
+    <section class="sky-card" aria-label="Interactive star map">
+      <div class="sky-heading"><div><span class="eyebrow">NIGHT SKY / LIVE MAP</span><h2>Celestial field</h2></div><span class="map-status">● MAP ACTIVE</span></div>
+      <canvas id="starMap" aria-label="Interactive star map. Click a star to learn more."></canvas>
+      <div class="sky-footer"><span>✧ DRAG TO EXPLORE</span><span>SELECT A STAR TO DISCOVER</span><span id="starCount">0 STARS</span></div>
+    </section>
+    <section class="info-grid">
+      <article class="info-card"><span class="card-kicker">01 / CONSTELLATION</span><h3 id="constellationName">The quiet sky</h3><p id="starDescription">Choose a bright point in the map to reveal a little story about the sky.</p></article>
+      <article class="info-card quote-card"><span class="card-kicker">A NOTE FOR THE CURIOUS</span><p>“Somewhere, something incredible is waiting to be known.”</p><small>— Carl Sagan</small></article>
+    </section>
+    <footer>EMBER PLANISPHERE <span>MADE FOR THE CURIOUS · © 2026</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
